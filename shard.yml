@@ -1,0 +1,10 @@
+name: ara3676
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Cycling Routes Scale & Distance Calculator — converts map measurements for bike routes: real distance and area from the scale you type in (ARA 3676, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3676:
+    main: src/main.cr
